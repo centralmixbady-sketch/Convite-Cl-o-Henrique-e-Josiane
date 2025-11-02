@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite de Casamento Interativo</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f0f0f0;
+            flex-direction: column;
+        }
+        .video-container {
+            width: 80%; /* Ajuste o tamanho do vídeo aqui */
+            max-width: 600px;
+            position: relative;
+        }
+        video {
+            width: 100%;
+            height: auto;
+        }
+        /* A div dos ícones começa OCULTA */
+        #icon-container {
+            display: none;
+            text-align: center;
+            padding: 15px;
+            background-color: white;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .icon-button {
+            margin: 0 10px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .icon-button img {
+            width: 70px; /* Ajuste o tamanho dos ícones aqui */
+            height: auto;
+            border: none;
+            transition: transform 0.2s;
+        }
+        .icon-button img:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="video-container">
+        <video id="weddingVideo" controls>
+            <!-- SUBSTITUA O LINK ABAIXO PELO SEU LINK DIRETO DO MP4 -->
+            <source src="https://drive.google.com/file/d/1c8MHTck4zgAAtccP49-SwNgfxlo3MzXb/view?usp=sharing">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+    </div>
+
+    <!-- Container dos Ícones (Inicialmente invisível) -->
+    <div id="icon-container">
+        <!-- SUBSTITUA OS LINKS ABAIXO PELOS SEUS DADOS REAIS -->
+        <a href="URL_DESTINO_1_RSVP" target="_blank" class="icon-button">
+            <img src="https://i.postimg.cc/fbCj88zz/COnfirma.png" alt="Confirmar Presença">
+        </a>
+        <a href="URL_DESTINO_2_LOCAL" target="_blank" class="icon-button">
+            <img src="https://i.postimg.cc/mrs8Xc7V/Cerimonia.png" alt="Localização cerimonia">
+        </a>
+        <a href="URL_DESTINO_3_LISTA" target="_blank" class="icon-button">
+            <img src="https://i.postimg.cc/QMhJg2rf/Lista-presentes.png" alt="Lista de Presentes">
+        </a>
+        <a href="URL_DESTINO_4_CONTATO" target="_blank" class="icon-button">
+            <img src="https://i.postimg.cc/YC1xWpT7/Confra.png" alt="localização festa">
+        </a>
+    </div>
+
+    <script>
+        // Script para mostrar os ícones quando o vídeo terminar
+        var video = document.getElementById('weddingVideo');
+        var iconContainer = document.getElementById('icon-container');
+
+        video.addEventListener('ended', function() {
+            // Quando o vídeo termina, mostra o container dos ícones (muda de display: none para display: block)
+            iconContainer.style.display = 'block';
+        });
+    </script>
+
+</body>
+</html>
